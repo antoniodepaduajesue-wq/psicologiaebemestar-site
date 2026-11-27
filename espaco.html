@@ -490,6 +490,10 @@ a.filter-link:hover{background:var(--white)}
 .cond-tel{color:#fff;font-weight:600;font-size:14.5px;text-align:center;margin-top:4px}
 @media (max-width:900px){.cond-box{grid-template-columns:1fr}.cond-cols{grid-template-columns:1fr}.cond-card{position:static}}
 
+/* espaço: fotografia única da sala de espera */
+.gallery.g-one{display:block}
+.gallery.g-one figure{aspect-ratio:16/9;border-radius:22px}
+@media (max-width:820px){.gallery.g-one figure{aspect-ratio:4/3}}
 /* yoga: vídeo e fotografias */
 .yoga{padding-top:0}
 .svc-more{display:inline-block;font-size:14px;font-weight:600;color:var(--clay);margin:-2px 0 10px;text-decoration:underline;text-underline-offset:3px}
@@ -565,13 +569,10 @@ a.filter-link:hover{background:var(--white)}
     <div class="wrap">
       <div class="sec-head">
         <div class="k"><span class="kicker">O nosso espaço</span><h2>Um lugar pensado para acolher</h2></div>
-        <p class="muted">Salas de espera tranquilas, gabinetes reservados e uma sala de pilates e fisioterapia, num rés-do-chão na Rua Conde da Covilhã.</p>
+        <p class="muted">Uma sala de espera tranquila, um gabinete de psicologia reservado e um estúdio de fisioterapia, pilates e yoga, num rés-do-chão na Rua Conde da Covilhã.</p>
       </div>
-      <div class="gallery">
-        <figure class="g-big"><img src="img/espaco-sala-espera.jpg" alt="Sala de espera com sofá, cadeiras e plantas" loading="lazy"><figcaption>Sala de espera</figcaption></figure>
-        <figure class="g-tall"><img src="img/espaco-sala-estar.jpg" alt="Sala de estar com cadeirões, candeeiro e girafas de madeira" loading="lazy"><figcaption>Sala de estar</figcaption></figure>
-        <figure><img src="img/espaco-gabinete-psicologia.jpg" alt="Porta do gabinete de psicologia e da sala de fisioterapia e pilates" loading="lazy"><figcaption>Gabinetes</figcaption></figure>
-        <figure><img src="img/espaco-entrada.jpg" alt="Entrada do Centro com expositor de folhetos" loading="lazy"><figcaption>Entrada</figcaption></figure>
+      <div class="gallery g-one">
+        <figure><img src="img/espaco-rececao.jpg" alt="Sala de espera do Centro com sofá, cadeiras, planta, televisão e acesso aos gabinetes, à fisioterapia e ao pilates" loading="lazy"><figcaption>Sala de espera</figcaption></figure>
       </div>
     </div>
   </section>

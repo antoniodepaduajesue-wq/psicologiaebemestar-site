@@ -490,6 +490,10 @@ a.filter-link:hover{background:var(--white)}
 .cond-tel{color:#fff;font-weight:600;font-size:14.5px;text-align:center;margin-top:4px}
 @media (max-width:900px){.cond-box{grid-template-columns:1fr}.cond-cols{grid-template-columns:1fr}.cond-card{position:static}}
 
+/* espaço: fotografia única da sala de espera */
+.gallery.g-one{display:block}
+.gallery.g-one figure{aspect-ratio:16/9;border-radius:22px}
+@media (max-width:820px){.gallery.g-one figure{aspect-ratio:4/3}}
 /* yoga: vídeo e fotografias */
 .yoga{padding-top:0}
 .svc-more{display:inline-block;font-size:14px;font-weight:600;color:var(--clay);margin:-2px 0 10px;text-decoration:underline;text-underline-offset:3px}
@@ -638,39 +642,6 @@ a.filter-link:hover{background:var(--white)}
     </div>
   </section>
 
-  <section class="block gabinete" id="gabinete">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="k"><span class="kicker">O gabinete</span><h2>Psicologia</h2></div>
-        <p class="muted">Um gabinete reservado e acolhedor, pensado para a privacidade e o conforto de cada consulta. Na parede, os diplomas de especialidade em Psicologia Clínica e da Saúde atribuídos pela Ordem dos Psicólogos Portugueses.</p>
-      </div>
-      <div class="gab-grid">
-        <div class="gab-left">
-          <figure class="g-main"><img src="img/gabinete-1.jpg" alt="Gabinete de psicologia com secretária, cadeirão, diplomas na parede e lavatório" loading="lazy"><figcaption>Gabinete de consulta</figcaption></figure>
-          <div class="gab-row">
-            <figure><img src="img/gabinete-2.jpg" alt="Zona de conversa do gabinete com sofá, cadeirão, candeeiro e mesa de apoio" loading="lazy"><figcaption>Zona de conversa</figcaption></figure>
-            <figure><img src="img/gabinete-diplomas.jpg" alt="Diplomas de especialidade em Psicologia Clínica e da Saúde da Ordem dos Psicólogos Portugueses" loading="lazy"><figcaption>Diplomas de especialidade</figcaption></figure>
-          </div>
-        </div>
-        <figure class="g-tall"><img src="img/gabinete-corredor.jpg" alt="Corredor com quadros e a placa da porta do gabinete de psicologia" loading="lazy"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="block estudio" id="estudio">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="k"><span class="kicker">O estúdio</span><h2>Fisioterapia, pilates e yoga</h2></div>
-        <p class="muted">Uma sala ampla e luminosa, com zona de tratamento, marquesa, piso para exercício no solo, espelhos, bolas e material de pilates.</p>
-      </div>
-      <div class="estudio-grid">
-        <figure class="e-a"><img src="img/estudio-1.jpg" alt="Estúdio com secretária, marquesa de fisioterapia, piso para exercício, espelhos e bolas de pilates" loading="lazy"><figcaption>Zona de tratamento e sala de exercício</figcaption></figure>
-        <figure class="e-v"><img src="img/estudio-2.jpg" alt="Modelo de coluna vertebral em primeiro plano e piso para exercício ao fundo" loading="lazy"></figure>
-        <figure class="e-b"><img src="img/estudio-3.jpg" alt="Sala de pilates e yoga com espelhos, quadros de posturas e quadro iluminado" loading="lazy"><figcaption>Espaço para pilates e yoga</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
   <section class="block yoga" id="yoga">
     <div class="wrap">
       <div class="sec-head">
@@ -690,6 +661,7 @@ a.filter-link:hover{background:var(--white)}
       </div>
     </div>
   </section>
+  <script>if(location.hash==='#estudio'||location.hash==='#gabinete')location.replace('espaco.html'+location.hash)</script>
 
   <section class="block cond" id="condutores">
     <div class="wrap">
